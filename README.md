@@ -1,0 +1,3 @@
+Windows VBscript for automating measurement devices with SCPI commands sent by Telnet. Script (VBscript sous Windows) d'automatisation d'appareils de mesure avec des commandes SCPI passées par Telnet.
+
+Automation script used for long-term optical Insertion Loss measurements (characterization of the climate behavior of FTTH Omelcom products). This script is used under a Windows environment and encapsulated in a VBscript '.vbs' file. It requires activation of the Windows Telnet Client. The measuring devices are two Exfo LTB-1 platforms, equipped with 3 modules: three laser sources (1310, 1550 and 1625nm), a MEMS optical switch (4 channels), and a fast photometer (max 5kHz). The recording of the IL data is also driven every 10 minutes by the script.
